@@ -6,7 +6,7 @@ import Business from './components/businessdashbord/business'
 
 const Home = () => {
   return (
-  <section className='bg-black  py-2  2xl:max-h-screen w-full 2xl:p-4 2xl:px-6 '>
+  <section className='bg-black  py-2  2xl:h-screen w-full 2xl:p-4 2xl:px-6 '>
   <Dashbord/>
   <Active/>
   <Business/>
